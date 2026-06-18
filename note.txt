@@ -1,0 +1,10 @@
+.main (height:auto)
+┌─────────────────────┐
+│                     │
+│      .page1         │ 100vh
+│                     │
+└─────────────────────┘
+
+Default behavior :-
+1. Agar kisi parent ko height nahi di jaati, to uski height auto hoti hai.
+2. auto ka matlab hai jitna content andar hoga utni height parent le lega.
